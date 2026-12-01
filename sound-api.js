@@ -136,6 +136,7 @@ function audioStop() {
   sleighFound = false;
   rudolphFound = false;
   stopShootingStars();
+  rightSidebarText.removeChild(starCounterP);
 }
 
 let xmasTree = document.getElementById('xmasTree');
