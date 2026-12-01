@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    background-image: url("images/day_background.png");
+    background-size: cover;
+    background-position: auto;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    position: relative;
+    z-index: 6;
+    margin: 0 160.5px;
+    padding: 5px 0;
+    color: green;
+    text-align: center;
+    background-color: darkred;
+    border: 1px solid gold;
+    border-left: none;
+    border-right: none;
+}
+
+#behindBar {
+    position: fixed;
+    z-index: 1;
+    left: 160.5px; 
+    top: 570px;
+    right: 161px;
+    bottom: 0;
+    margin: 0;
+    background-color: rgba(15, 109, 141, 0.639);    
+}
+
+#bottomBar {
+    position: fixed;
+    z-index: 6;
+    left: 160.5px; 
+    right: 161px;
+    bottom: 0;
+    margin: 0;
+    background-color: darkred;
+    border: 1px solid gold;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    
+}
+
+#santa {
+    position: absolute;
+    left: 50%;
+    top: 100px;
+    font-size: 4rem;
+    z-index: 3;
+}
+
+#sleigh {
+    position: absolute;
+    left: 30%;
+    top: 73%;
+    font-size: 4rem;
+    z-index: 3;
+}
+
+#xmasTree {
+    position: absolute;
+    left: 45%;
+    top: 72%;
+    font-size: 4rem;
+    z-index: 3;
+}
+
+#rudolph {
+    position: absolute;
+    left: 60%;
+    top: 81%;
+    font-size: 4rem;
+    z-index: 3;
+}
+
+#snowLandscape {
+    position: absolute;
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+#leftSidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 160px;
+    background-color: darkred;
+    border: 1px solid gold;
+    gap: 10px;
+    z-index: 5;
+}
+
+#rightSidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    width: 160px;
+    background-color: darkred;
+    border: 1px solid gold;
+    z-index: 5;
+}
+
+#rightSidebarText {
+    color: white;
+    text-align: center;
+    position: relative;
+    top: -150px;
+    z-index: 5;
+}
+
+#xmasLight {
+    padding: 10px;
+    background-color: rgb(158, 55, 55);
+    border-radius: 20px;
+    color: white;
+}
+
+#record {
+    padding: 10px;
+    background-color: rgb(158, 55, 55);
+    border-radius: 20px;
+    color: white;
+}
+
+#play {
+    padding: 10px;
+    background-color: rgb(158, 55, 55);
+    border-radius: 20px;
+    color: white;
+}
