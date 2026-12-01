@@ -125,20 +125,21 @@ function audioStop() {
     audio.pause();
     audio.currentTime = 0;
   }
-  xmasTree.innerText = "🌲";
-  light = "off";
-  myButton.innerText = "Goodnight!";
-  myBody.style.backgroundImage = 'url("images/day_background.png")';
-  heading.style.color = "green"
-  pause("audios/carol_of_the_bells.mp3");
+
+  if (light === "on") {
+    xmasTree.innerText = "🌲";
+    light = "off";
+    myButton.innerText = "Goodnight!";
+    myBody.style.backgroundImage = 'url("images/day_background.png")';
+    heading.style.color = "green"
+    pause("audios/carol_of_the_bells.mp3");
+    stopShootingStars();
+    rightSidebarText.removeChild(starCounterP);
+  }
   isPlaying = false;
   treeFound = false;
   sleighFound = false;
   rudolphFound = false;
-  stopShootingStars();
-  if(light === "off") {
-    rightSidebarText.removeChild(starCounterP);
-  }
 }
 
 let xmasTree = document.getElementById('xmasTree');
